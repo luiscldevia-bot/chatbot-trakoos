@@ -1,0 +1,29 @@
+{
+  "name": "trakos-chatbot-serverless",
+  "version": "1.0.0",
+  "description": "Chatbot serverless de Trakos usando Azure Functions",
+  "main": "ChatFunction/index.js",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests specified\" && exit 0",
+    "deploy": "func azure functionapp publish trakos-chatbot-functions"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0"
+  },
+  "devDependencies": {
+    "azure-functions-core-tools": "^4.0.5455"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "azure-functions",
+    "chatbot",
+    "trakos",
+    "serverless",
+    "gemini-ai"
+  ],
+  "author": "Trakos LLC",
+  "license": "MIT"
+}

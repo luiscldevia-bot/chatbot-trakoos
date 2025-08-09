@@ -1,0 +1,78 @@
+{
+  "empresa": {
+    "nombre": "Trakos LLC",
+    "ubicacion": "Miami, Florida, Estados Unidos",
+    "contacto": {
+      "email": "info@trakos.net",
+      "telefono": "+1 305 555 5555",
+      "direccion": "701 Brickell Avenue, Suite 1500, Miami, FL 33131"
+    },
+    "cobertura": "Global desde Miami: Estados Unidos, Latinoamérica, Europa y Asia"
+  },
+  "producto": {
+    "nombre": "Trakos",
+    "descripcion": "Aplicación multiplataforma potenciada por IA para gestión operativa diaria",
+    "proposito": "Transforma la gestión de operaciones proporcionando el pulso exacto del avance de cada tarea, rendimiento de colaboradores y eficiencia de equipos con datos en tiempo real",
+    "problema": "Información oportuna y precisa como activo más valioso. Sin ella, cada decisión puede ser un riesgo costoso"
+  },
+  "precios": {
+    "plan_estandar": {
+      "precio": "$37 USD/año",
+      "usuarios": "Hasta 100 trabajadores",
+      "creditos_ia": "1,000 créditos anuales incluidos",
+      "pago": "Solo el administrador paga, trabajadores gratis"
+    },
+    "creditos": {
+      "equivalencia": "1,000 créditos = 1,000 reportes IA",
+      "validez": "1 año desde adquisición",
+      "recarga": "Disponible desde la app"
+    }
+  },
+  "funcionalidades": [
+    "Reportes automáticos de desempeño y productividad",
+    "Anticipación inteligente para decisiones estratégicas", 
+    "Datos en tiempo real desde el campo",
+    "Trazabilidad completa de tareas y trabajadores",
+    "Reportes PDF profesionales con gráficos e indicadores"
+  ],
+  "proceso": [
+    "Administrador crea cuenta y registra equipo",
+    "Planifica tareas y objetivos con unidades personalizadas",
+    "Equipo reporta desde campo/tienda con fotos y comentarios",
+    "Trakos genera reportes automáticos con IA"
+  ],
+  "industrias": {
+    "construccion": "Control de avance físico, maquinaria, materiales y cronogramas",
+    "mineria": "Desempeño en perforación, voladura, acarreo y planta",
+    "manufactura": "Trazabilidad por línea, control de mermas y productividad",
+    "comercio": "Unidades vendidas, conversión por tienda, rendimiento por vendedor",
+    "logistica": "Control por rutas, entregas y eficiencia por vehículo",
+    "agroindustria": "Gestión por hectárea, consumo de insumos y rendimiento"
+  },
+  "ventajas": [
+    "Precio accesible: $37/año vs soluciones enterprise",
+    "Simplicidad: 4 pasos vs meses de configuración",
+    "IA integrada sin costos extra",
+    "Solo administrador paga",
+    "Hasta 100 usuarios incluidos",
+    "Multiplataforma: móvil y web"
+  ],
+  "beneficios": [
+    "Visibilidad operativa completa",
+    "Decisiones basadas en datos reales",
+    "Anticipación de problemas",
+    "Optimización de recursos",
+    "Control de costos",
+    "Reportes para auditorías"
+  ],
+  "tecnologia": {
+    "plataformas": ["iOS", "Android", "Web"],
+    "disponibilidad": "24/7 en la nube",
+    "roles": ["Administrador", "Trabajador"],
+    "reportes": "Automáticos semanales + manuales"
+  },
+  "liderazgo": {
+    "ceo": "Wilfredo Pari, MBA",
+    "vision": "Solo con datos auténticos y en tiempo real se pueden tomar decisiones que generen valor y aseguren el éxito"
+  }
+}
